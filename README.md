@@ -4,7 +4,7 @@
 
 I build software at the intersection of **AI assistants, automation, media tooling, games, and user-focused developer experiences**. My projects are experimental, product-minded, and developed around a simple goal: turn ambitious ideas into working systems that people can use.
 
-> This profile is a high-level project overview. More comprehensive documentation, design notes, experiments, and development history will be published in the **sososo** documentation repository as that documentation hub is developed.
+> This profile is a high-level project overview. More comprehensive documentation, design notes, experiments, and development history are being maintained in the [crimson-roy-docs](https://github.com/crimson-roy/crimson-roy-docs) documentation repository.
 
 ---
 
@@ -103,7 +103,7 @@ For model development, the practical goal is not to train a foundation model fro
 
 ## Project documentation
 
-This README is the concise public overview. A more comprehensive documentary covering architecture, design decisions, experiments, milestones, and development history will be maintained in the **sososo** repository/documentation hub.
+This README is the concise public overview. A more comprehensive documentary covering architecture, design decisions, experiments, milestones, and development history is maintained in the [crimson-roy-docs](https://github.com/crimson-roy/crimson-roy-docs) repository/documentation hub.
 
 Until that documentation hub is publicly available, the individual project repositories remain the source of truth for their current implementation details:
 
